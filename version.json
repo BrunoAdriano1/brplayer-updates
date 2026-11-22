@@ -1,6 +1,7 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.0.2",
-    "apkUrl":  "https://github.com/BrunoAdriano1/brplayer-updates/releases/latest/download/BRPlayer.apk",
-    "changelog":  "Parser tolerante a JSON quebrado do painel, versao ao lado do nome, busca legivel."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/BrunoAdriano1/brplayer-updates/releases/download/v1.0.4/BRPlayer.apk",
+  "changelog": "Filmes e Series: nova barra de categorias, o foco volta ao ultimo item e foco inicial nos detalhes. TV Online: zapping e navegacao melhorados. Player mais robusto apos erros. Login automatico com diagnostico e nova tentativa. Grades mais rapidas.",
+  "sha256": "8f41b71d3df455c3a94418e889d27288e87cfce4d702277e897ba9c92fa8d7ff"
 }
