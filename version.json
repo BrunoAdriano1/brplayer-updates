@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.0.5",
-    "apkUrl":  "https://github.com/BrunoAdriano1/brplayer-updates/releases/download/v1.0.5/BRPlayer.apk",
-    "changelog":  "Sincronizacao em segundo plano sem bloquear a Home, User-Agent configuravel, EPG XMLTV com ajuste de fuso e mapeamento manual, backup e restauracao local (.brp), restauracao da TV ao Vivo ao voltar do player, entrada inteligente de playlists (get.php, sonda M3U, fallback por categoria, QR/LAN) e melhorias de layout em TV 720p.",
-    "sha256":  "763ad2ea5f4de53b2adbdb52b2bc62b18782ca6913c55f1bcca001fe1e3b013d"
+    "versionCode":  7,
+    "versionName":  "1.0.6",
+    "apkUrl":  "https://github.com/BrunoAdriano1/brplayer-updates/releases/download/v1.0.6/BRPlayer.apk",
+    "changelog":  "Atualizacao no app agora mostra barra de progresso com loading na tela e abre o instalador automaticamente ao terminar, alem da correcao visual na barra Buscar da TV ao Vivo, Filmes e Series.",
+    "sha256":  "7fcea612842eede32bb1084f0113729b8f6fb24dc2e5c81d476d022832118d9b"
 }
